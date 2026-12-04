@@ -35,6 +35,8 @@ vários terapeutas.
 - [Gestão financeira](https://www.terapee.com.br/funcionalidades/gestao-financeira): receitas, despesas e repasses da clínica.
 - [Emissão de NFS-e](https://www.terapee.com.br/funcionalidades/nota-fiscal-nfse): nota fiscal de serviço emitida direto da cobrança paga.
 - [Emissão de recibos](https://www.terapee.com.br/funcionalidades/emissao-de-recibos): recibos em PDF para os pacientes.
+- [Recibo Receita Saúde](https://www.terapee.com.br/funcionalidades/receita-saude): no plano Individual, o recibo do Receita Saúde é emitido direto da cobrança paga (ou o mês inteiro de uma vez), com o PDF guardado no sistema. Exige procuração no e-CAC para a Terapee.
+- [IA Terapee](https://www.terapee.com.br/funcionalidades/inteligencia-artificial): ditado de evolução, resumo do paciente, relatórios, preparação da sessão, assistente da clínica no WhatsApp e Raio-X da clínica, pagos com créditos. O Clínica Max inclui 300 créditos por mês; nos planos Individual e Clínica os créditos são contratados à parte.
 - [Formulários personalizáveis](https://www.terapee.com.br/funcionalidades/formularios-personalizaveis): anamnese e questionários digitais.
 - [Documentos personalizáveis](https://www.terapee.com.br/funcionalidades/documentos-personalizaveis): laudos, atestados e declarações a partir de modelos.
 - [Check-in de pacientes](https://www.terapee.com.br/funcionalidades/check-in): marque presença, falta ou cancelamento e veja as sessões que ficaram sem baixa.
