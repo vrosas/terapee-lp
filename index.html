@@ -2403,6 +2403,48 @@ document.addEventListener('click', function (e) {
 }
 @media (max-width: 345px) { .header-actions .btn-primary { display: none !important; } }
 
+/* IA Terapee — destaque na home */
+.nh .nh-ai-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; background: var(--violet-soft); color: var(--ink); font-size: .85rem; font-weight: 600; text-decoration: none; margin-bottom: 14px; border: 1px solid #DCD3FF; }
+.nh .nh-ai-pill b { background: var(--violet); color: #fff; border-radius: 999px; padding: 2px 9px; font-size: .75rem; letter-spacing: .02em; }
+.nh .nh-ai-pill svg.nh-i { width: 16px; height: 16px; color: var(--violet); }
+.nh .nh-ai-pill:hover { border-color: var(--violet); }
+.nh .nh-ai { max-width: 1240px; margin: 0 auto; border-radius: 28px; background: radial-gradient(120% 90% at 100% 0%, #3B2E9E 0%, rgba(59,46,158,0) 55%), linear-gradient(160deg, #141C4D 0%, #0D1338 100%); color: #D5DAF0; overflow: hidden; }
+.nh .nh-ai > .nh-wrap { padding-block: 84px; padding-inline: clamp(20px, 5vw, 64px); max-width: 1240px; }
+.nh .nh-ai h2 { color: #fff; }
+.nh .nh-ai .nh-lead { color: #C3C9E6; }
+.nh .nh-ai .nh-chip-eyebrow { background: rgba(255,255,255,.1); color: #fff; }
+.nh .nh-ai .nh-checks b { color: #fff; }
+.nh .nh-ai .nh-checks span { color: #B7BEDF; }
+.nh .nh-ai .nh-checks li::before { background-color: var(--violet); }
+.nh .nh-ai .nh-btn-ghost { color: #fff; border-color: rgba(255,255,255,.35); background: transparent; }
+.nh .nh-ai .nh-btn-ghost:hover { border-color: #fff; background: rgba(255,255,255,.08); }
+.nh .nh-ai-demo { position: relative; display: grid; gap: 14px; }
+.nh .nh-ai-card { background: #fff; color: var(--fg); border-radius: 18px; padding: 20px 22px; box-shadow: 0 24px 60px -24px rgba(0,0,0,.55); }
+.nh .nh-ai-card .nh-lbl { display: flex; align-items: center; gap: 8px; font-size: .78rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.nh .nh-ai-rec { display: flex; align-items: center; gap: 12px; margin: 12px 0 14px; }
+.nh .nh-ai-rec .nh-dot { width: 34px; height: 34px; border-radius: 50%; background: #FDE8E8; display: grid; place-items: center; flex: none; }
+.nh .nh-ai-rec .nh-dot i { width: 12px; height: 12px; border-radius: 50%; background: #E5484D; }
+.nh .nh-ai-wave { flex: 1; height: 28px; background: repeating-linear-gradient(90deg, var(--violet) 0 3px, transparent 3px 7px); -webkit-mask: linear-gradient(180deg, transparent 0 20%, #000 20% 80%, transparent 80%), radial-gradient(60% 100% at 50% 50%, #000 40%, transparent 100%); mask: radial-gradient(70% 100% at 40% 50%, #000 35%, rgba(0,0,0,.35) 100%); opacity: .8; border-radius: 4px; }
+.nh .nh-ai-rec small { font-variant-numeric: tabular-nums; color: var(--muted); font-weight: 600; }
+.nh .nh-ai-draft { border-top: 1px dashed var(--line); padding-top: 12px; font-size: .9rem; line-height: 1.55; }
+.nh .nh-ai-draft b { color: var(--ink); }
+.nh .nh-ai-draft p { margin: 0 0 6px; }
+.nh .nh-ai-tag { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: .78rem; font-weight: 600; color: var(--violet); background: var(--violet-soft); border-radius: 999px; padding: 4px 10px; }
+.nh .nh-ai-tag svg.nh-i { width: 14px; height: 14px; }
+.nh .nh-ai-wa { margin-left: 18%; background: #fff; border-radius: 18px; padding: 14px 16px; box-shadow: 0 24px 60px -24px rgba(0,0,0,.55); font-size: .88rem; color: var(--fg); display: grid; gap: 8px; }
+.nh .nh-ai-wa .nh-q { justify-self: end; background: #DCF8C6; border-radius: 12px 12px 2px 12px; padding: 7px 11px; color: #1b2b1b; }
+.nh .nh-ai-wa .nh-a { background: var(--tint); border-radius: 12px 12px 12px 2px; padding: 8px 11px; }
+.nh .nh-ai-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.nh .nh-ai-item { display: grid; grid-template-columns: 40px minmax(0,1fr); gap: 14px; align-items: start; padding: 20px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); }
+.nh .nh-ai-item .nh-ibadge { background: rgba(123,92,245,.22); color: #CFC3FF; }
+.nh .nh-ai-item h3 { color: #fff; font-size: 1rem; margin: 2px 0 4px; }
+.nh .nh-ai-item p { color: #B7BEDF; font-size: .9rem; margin: 0; }
+.nh .nh-ai-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,.1); font-size: .92rem; color: #C3C9E6; }
+.nh .nh-ai-foot b { color: #fff; }
+.nh .nh-ai-foot a { color: #CFC3FF; font-weight: 600; }
+@media (max-width: 900px) { .nh .nh-ai-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } .nh .nh-ai > .nh-wrap { padding-block: 56px; } .nh .nh-ai-wa { margin-left: 0; } }
+@media (max-width: 600px) { .nh .nh-ai-grid { grid-template-columns: 1fr; } .nh .nh-ai { border-radius: 20px; } }
+
 </style>
 <script src="/assets/track.js" defer></script>
 </head>
@@ -2452,6 +2494,9 @@ document.addEventListener('click', function (e) {
   <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 18.7a6 6 0 0 1 10 0"/></symbol>
   <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3z"/></symbol>
   <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
   <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
 </svg>
 
@@ -2460,6 +2505,7 @@ document.addEventListener('click', function (e) {
   <section class="nh-hero nh-gutter" id="topo">
     <div class="nh-wrap nh-two">
       <div class="nh-hero-copy" data-pos="hero">
+        <a class="nh-ai-pill" href="#ia" data-track="hero_ia" data-pos="hero"><b>Novo</b>IA que escreve a evolução enquanto você dita <svg class="nh-i"><use href="#i-right"/></svg></a>
         <span class="nh-chip-eyebrow"><svg class="nh-i"><use href="#i-spark"/></svg>Sistema de gestão feito para terapia</span>
         <h1>Menos faltas. <span class="nh-hl">Menos planilha.</span> Mais tempo para atender.</h1>
         <p class="nh-lead">A Terapee junta agenda, prontuário, cobrança e nota fiscal num só lugar, feita para quem atende por sessão, pacote e mensalidade.</p>
@@ -2493,6 +2539,60 @@ document.addEventListener('click', function (e) {
         <a class="nh-float nh-f1" href="/funcionalidades/lembretes-whatsapp" data-track="ilustracao_confirmacao" data-pos="hero" aria-label="Helena confirmou a sessão de terça, 08:00. Ver como funcionam os lembretes pelo WhatsApp"><span class="nh-ibadge"><svg class="nh-i"><use href="#i-msg"/></svg></span><span class="nh-ftxt"><b>Helena confirmou</b><span>Sessão de terça, 08:00</span></span></a>
         <a class="nh-float nh-f2" href="/funcionalidades/pacotes-de-sessoes" data-track="ilustracao_pacote" data-pos="hero" aria-label="Pacote 9 de 12, 3 sessões a realizar. Ver como funcionam os pacotes de sessões"><span class="nh-ibadge"><svg class="nh-i"><use href="#i-box"/></svg></span><span class="nh-ftxt"><b>Pacote 9 de 12</b><span>Lucas M. · 3 a realizar</span></span></a>
         <a class="nh-float nh-f3" href="/funcionalidades/nota-fiscal-nfse" data-track="ilustracao_nfse" data-pos="hero" aria-label="NFS-e emitida a partir do pagamento. Ver como funciona a emissão de nota fiscal"><span class="nh-ibadge"><svg class="nh-i"><use href="#i-receipt"/></svg></span><span class="nh-ftxt"><b>NFS-e emitida</b><span>A partir do pagamento de outubro</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1b. IA Terapee -->
+  <section class="nh-sec nh-gutter" id="ia" style="padding-top:24px">
+    <div class="nh-ai">
+      <div class="nh-wrap">
+        <div class="nh-two">
+          <div class="nh-head">
+            <span class="nh-chip-eyebrow"><svg class="nh-i"><use href="#i-spark"/></svg>Novo · IA Terapee</span>
+            <h2>Atenda. A IA cuida da papelada.</h2>
+            <p class="nh-lead">Dite a evolução pelo celular ao fim da sessão e receba o texto pronto no modelo da clínica. Você revisa e salva. Sem ficar até tarde escrevendo prontuário.</p>
+            <ul class="nh-checks" style="margin-top:22px">
+              <li><span><b>Evolução por ditado</b>Fale por até 10 minutos. O áudio é transcrito, organizado e apagado em seguida.</span></li>
+              <li><span><b>Nada é salvo sem você</b>O texto entra no editor para revisão. Quem assina a evolução é o profissional.</span></li>
+              <li><span><b>Seus dados não treinam modelos</b>A IA só é ligada quando a clínica decide, em Configurações.</span></li>
+            </ul>
+            <div class="nh-actions" style="margin-top:28px">
+              <a class="nh-btn nh-btn-primary" href="https://web.terapee.com.br/register" target="_blank" rel="noopener" data-track="ia_teste" data-pos="ia">Testar com 30 créditos grátis <svg class="nh-i"><use href="#i-arrow"/></svg></a>
+              <a class="nh-btn nh-btn-ghost" href="/funcionalidades/inteligencia-artificial" data-track="ia_saiba_mais" data-pos="ia">Ver tudo que a IA faz</a>
+            </div>
+          </div>
+          <div class="nh-ai-demo" aria-hidden="true">
+            <div class="nh-ai-card">
+              <span class="nh-lbl"><svg class="nh-i" style="width:16px;height:16px"><use href="#i-mic"/></svg>Ditado · Lucas M. · Fono</span>
+              <div class="nh-ai-rec"><span class="nh-dot"><i></i></span><span class="nh-ai-wave"></span><small>02:41</small></div>
+              <div class="nh-ai-draft">
+                <p><b>Atividades:</b> jogo de nomeação com figuras e treino do fonema /r/ em palavras.</p>
+                <p><b>Resposta:</b> acertou 8 de 10, com menos apoio que na sessão anterior.</p>
+                <p><b>Próxima sessão:</b> levar o /r/ para frases curtas.</p>
+                <span class="nh-ai-tag"><svg class="nh-i"><use href="#i-spark"/></svg>Rascunho pronto para revisar</span>
+              </div>
+            </div>
+            <div class="nh-ai-wa">
+              <span class="nh-q">Quanto tenho a receber esta semana?</span>
+              <span class="nh-a"><b>R$ 4.320</b> em 18 cobranças. 3 estão vencidas, quer a lista?</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="nh-ai-grid">
+          <div class="nh-ai-item"><span class="nh-ibadge"><svg class="nh-i"><use href="#i-mic"/></svg></span><div><h3>Evolução por ditado</h3><p>Fale do jeito que preferir e receba a evolução escrita.</p></div></div>
+          <div class="nh-ai-item"><span class="nh-ibadge"><svg class="nh-i"><use href="#i-clip"/></svg></span><div><h3>Resumo do prontuário</h3><p>Meses de evoluções em uma página, para retomar um caso.</p></div></div>
+          <div class="nh-ai-item"><span class="nh-ibadge"><svg class="nh-i"><use href="#i-cal"/></svg></span><div><h3>Preparação da sessão</h3><p>O que ficou combinado nas últimas sessões, antes de atender.</p></div></div>
+          <div class="nh-ai-item"><span class="nh-ibadge"><svg class="nh-i"><use href="#i-doc"/></svg></span><div><h3>Rascunho de relatórios</h3><p>Relatório para escola, médico ou convênio a partir do prontuário.</p></div></div>
+          <div class="nh-ai-item"><span class="nh-ibadge"><svg class="nh-i"><use href="#i-msg"/></svg></span><div><h3>Assistente no WhatsApp</h3><p>Pergunte sobre agenda, cobranças e pacientes e receba a resposta na hora.</p></div></div>
+          <div class="nh-ai-item"><span class="nh-ibadge"><svg class="nh-i"><use href="#i-chart"/></svg></span><div><h3>Raio-X da clínica</h3><p>Toda segunda, o que está deixando dinheiro na mesa e o que fazer.</p></div></div>
+        </div>
+
+        <div class="nh-ai-foot">
+          <span><b>300 créditos por mês inclusos no Clínica Max.</b> Nos planos Individual e Clínica, créditos à parte a partir de R$ 49/mês.</span>
+          <a href="/funcionalidades/inteligencia-artificial#precos" data-track="ia_precos" data-pos="ia">Ver quanto custa cada ação →</a>
+        </div>
       </div>
     </div>
   </section>
