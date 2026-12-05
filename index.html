@@ -2345,6 +2345,18 @@ document.addEventListener('click', function (e) {
 .nh .nh-plan .nh-checks li::before { width: 18px; height: 18px; background-size: 11px; }
 .nh .nh-plan .nh-checks li { grid-template-columns: 18px minmax(0,1fr); gap: 10px; }
 .nh .nh-plan .nh-btn { width: 100%; }
+.nh .nh-plan .nh-checks li.nh-ai-li { margin-top: 4px; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--violet) 9%, transparent); border: 1px solid color-mix(in srgb, var(--violet) 28%, transparent); grid-template-columns: 18px minmax(0,1fr); }
+.nh .nh-plan .nh-checks li.nh-ai-li::before { background-color: var(--violet); }
+.nh .nh-plan .nh-checks li.nh-ai-li b { font-size: .93rem; }
+.nh .nh-plan .nh-checks li.nh-ai-li span { font-size: .88rem; }
+.nh .nh-aiplans { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 22px; padding: 24px 26px; border-radius: 18px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--violet) 30%, var(--line)); margin-bottom: 18px; }
+.nh .nh-aiplans h3 { margin: 0 0 8px; font-size: 1.05rem; display: flex; align-items: center; gap: 8px; }
+.nh .nh-aiplans h3 svg.nh-i { width: 18px; height: 18px; color: var(--violet); }
+.nh .nh-aiplans p, .nh .nh-aiplans li { color: var(--muted); font-size: .9rem; margin: 0; }
+.nh .nh-aiplans ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.nh .nh-aiplans li b { color: var(--ink); font-weight: 600; }
+.nh .nh-aiplans a { color: var(--accent); font-weight: 600; }
+@media (max-width: 920px) { .nh .nh-aiplans { grid-template-columns: 1fr; gap: 16px; } }
 .nh .nh-included { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; list-style: none; padding: 18px 24px; margin: 0; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); font-size: .92rem; }
 .nh .nh-included li { display: flex; align-items: center; gap: 7px; }
 .nh .nh-included svg.nh-i { width: 17px; height: 17px; color: var(--ok); }
@@ -2887,6 +2899,7 @@ document.addEventListener('click', function (e) {
             <li><span>Agenda, prontuário, financeiro e relatórios</span></li>
             <li><span>Lembretes pelo WhatsApp (número da Terapee)</span></li>
             <li><span>Suporte por e-mail</span></li>
+            <li class="nh-ai-li"><span><b>IA opcional</b>+ R$ 49/mês por 150 créditos mensais</span></li>
           </ul>
           <a class="nh-btn nh-btn-ghost" href="https://web.terapee.com.br/register" target="_blank" rel="noopener">Testar o Individual</a>
         </article>
@@ -2901,6 +2914,7 @@ document.addEventListener('click', function (e) {
             <li><span>Salas, convênios e repasse por profissional</span></li>
             <li><span>Acesso para recepção e financeiro</span></li>
             <li><span>Suporte prioritário</span></li>
+            <li class="nh-ai-li"><span><b>IA opcional</b>+ R$ 159/mês por 500 créditos mensais</span></li>
           </ul>
           <a class="nh-btn nh-btn-primary" href="https://web.terapee.com.br/register" target="_blank" rel="noopener">Testar o Clínica</a>
         </article>
@@ -2914,9 +2928,34 @@ document.addEventListener('click', function (e) {
             <li><span>WhatsApp pelo número da sua clínica</span></li>
             <li><span>Mensagens personalizáveis e aniversário automático</span></li>
             <li><span>Suporte VIP</span></li>
+            <li class="nh-ai-li"><span><b>IA inclusa</b>300 créditos por mês, sem custo a mais</span></li>
           </ul>
           <a class="nh-btn nh-btn-ghost" href="https://web.terapee.com.br/register" target="_blank" rel="noopener">Testar o Clínica Max</a>
         </article>
+      </div>
+      <div class="nh-aiplans" aria-label="IA Terapee nos planos">
+        <div>
+          <h3><svg class="nh-i"><use href="#i-spark"/></svg>IA Terapee em todos os planos</h3>
+          <p>Ditado de evolução, resumo do paciente, rascunho de relatório e assistente no WhatsApp usam créditos compartilhados pela clínica. No teste grátis você recebe 30 créditos para experimentar.</p>
+        </div>
+        <div>
+          <h3>O que 1 crédito faz</h3>
+          <ul>
+            <li><b>3 minutos</b> de ditado de evolução</li>
+            <li><b>1 resumo</b> do paciente (relatório: 2 créditos)</li>
+            <li><b>2 perguntas</b> à assistente no WhatsApp</li>
+            <li><b>Grátis:</b> preparação da sessão e Raio-X semanal</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Precisa de mais?</h3>
+          <ul>
+            <li>Pacotes avulsos para qualquer plano, válidos por 12 meses:</li>
+            <li><b>100 créditos</b> por R$ 49 · <b>300</b> por R$ 129 · <b>1.000</b> por R$ 390</li>
+            <li>Se os créditos acabarem, só a IA para. Nada é cobrado sem você contratar.</li>
+            <li><a href="/funcionalidades/inteligencia-artificial/#precos">Ver preços da IA</a></li>
+          </ul>
+        </div>
       </div>
       <ul class="nh-included" aria-label="Incluído em todos os planos">
         <li><svg class="nh-i"><use href="#i-check"/></svg>Usuários = toda a equipe (profissionais, recepção, financeiro)</li>
