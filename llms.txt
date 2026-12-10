@@ -76,4 +76,5 @@ vários terapeutas.
 ## Opcional
 
 - [Política de Privacidade](https://www.terapee.com.br/politica-de-privacidade)
+- [Exclusão de dados (LGPD)](https://www.terapee.com.br/exclusao-de-dados): como pacientes, clínicas e profissionais pedem a exclusão dos seus dados
 - [Termos de Uso](https://www.terapee.com.br/termos-de-uso)
