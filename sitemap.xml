@@ -48,6 +48,7 @@
   <!-- Legal -->
   <url><loc>https://www.terapee.com.br/politica-de-privacidade</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://www.terapee.com.br/termos-de-uso</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.terapee.com.br/exclusao-de-dados</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 
   <!-- Ferramentas -->
   <url><loc>https://www.terapee.com.br/ferramentas/calculadora-de-precificacao</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
