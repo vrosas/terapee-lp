@@ -5,14 +5,15 @@
 > prontuário eletrônico, lembretes automáticos no WhatsApp, cobrança recorrente,
 > telemedicina e emissão de NFS-e em um só lugar.
 
-Terapee é um software web (SaaS) em português, acessível pelo navegador e pelo celular,
-sem instalação. Atende desde profissionais que trabalham sozinhos até clínicas com
+Terapee é um software web (SaaS) em português, acessível pelo navegador no computador,
+no tablet e no celular. Também tem app para Android na Google Play. Atende desde profissionais que trabalham sozinhos até clínicas com
 vários terapeutas.
 
 ## Fatos principais
 
 - Site oficial: https://www.terapee.com.br/
 - Aplicação: https://web.terapee.com.br/
+- App Android (Google Play): https://play.google.com/store/apps/details?id=br.com.terapee.app3.twa
 - Idioma e mercado: português do Brasil (pt-BR)
 - Teste grátis: 14 dias, sem cartão de crédito
 - Planos mensais, com preço fixo por clínica (não por profissional): Individual R$ 79 · Clínica R$ 229 · Clínica Max R$ 349. No anual, 20% de desconto e pagamento em parcela única: Individual R$ 758,40/ano (R$ 63,20/mês) · Clínica R$ 2.198,40/ano (R$ 183,20/mês) · Clínica Max R$ 3.350,40/ano (R$ 279,20/mês). Comparativo completo: https://www.terapee.com.br/planos/
