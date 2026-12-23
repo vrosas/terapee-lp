@@ -19,7 +19,7 @@
 (function () {
   var KEY = 'terapee_cookie_consent_v2';
   var CLARITY_ID = 'h8iifiakrd';
-  var META_PIXEL_ID = '1213807477458504';
+  var META_PIXEL_ID = '1299627600709079';
   var loaded = false;
 
   function read() {
