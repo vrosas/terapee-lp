@@ -1,18 +1,25 @@
 /*
- * Consentimento de cookies de análise (LGPD, art. 7º, I e art. 8º).
+ * Consentimento de cookies de análise e de publicidade (LGPD, art. 7º, I e art. 8º).
  *
  * O Microsoft Clarity grava a navegação (cliques, rolagem, movimento do mouse)
  * e só é carregado DEPOIS que o visitante aceita. Recusar ou ignorar o aviso
- * mantém o site funcionando sem ele. A escolha fica no navegador
+ * mantém o site funcionando sem ele. O mesmo vale para o pixel da Meta, que
+ * mede o resultado dos anúncios no Instagram e no Facebook. A escolha fica no navegador
  * (localStorage) e pode ser mudada pelo link "Preferências de cookies" do
  * rodapé, que chama window.terapeeCookiePrefs().
  *
  * Sem localStorage (navegação privada, bloqueio de site), o aviso aparece de
- * novo a cada página e o Clarity não carrega: na dúvida, não há consentimento.
+ * novo a cada página e nada disso carrega: na dúvida, não há consentimento.
+ *
+ * KEY muda de versão quando entra uma finalidade nova: quem aceitou a v1 só
+ * aceitou o Clarity e precisa ver o aviso de novo. O pixel fica SÓ neste site,
+ * nunca no aplicativo (web.terapee.com.br), que tem dados de pacientes. Não
+ * usar o <noscript><img> sugerido pela Meta: ele rastreia quem não aceitou.
  */
 (function () {
-  var KEY = 'terapee_cookie_consent_v1';
+  var KEY = 'terapee_cookie_consent_v2';
   var CLARITY_ID = 'h8iifiakrd';
+  var META_PIXEL_ID = '1213807477458504';
   var loaded = false;
 
   function read() {
@@ -32,6 +39,29 @@
     })(window, document, 'clarity', 'script', CLARITY_ID);
   }
 
+  function loadMetaPixel() {
+    if (window.fbq) return;
+    (function (f, b, e, v, n, t, s) {
+      n = f.fbq = function () {
+        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+      };
+      if (!f._fbq) f._fbq = n;
+      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+      t = b.createElement(e); t.async = true; t.src = v;
+      s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+    })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    // Sem coleta automática de cliques e metadados: só os eventos enviados aqui
+    // e em track.js.
+    window.fbq('set', 'autoConfig', false, META_PIXEL_ID);
+    window.fbq('init', META_PIXEL_ID);
+    window.fbq('track', 'PageView');
+  }
+
+  function loadOptional() {
+    loadClarity();
+    loadMetaPixel();
+  }
+
   function removeBanner() {
     var el = document.getElementById('tp-cookie-banner');
     if (el) el.parentNode.removeChild(el);
@@ -41,10 +71,12 @@
     write(v);
     removeBanner();
     if (v === 'granted') {
-      loadClarity();
+      if (window.fbq) window.fbq('consent', 'grant');
+      loadOptional();
     } else if (loaded) {
       // Já carregado nesta página: a recusa vale a partir da próxima.
       try { window.clarity('consent', false); } catch (e) { /* ignora */ }
+      try { window.fbq('consent', 'revoke'); } catch (e) { /* ignora */ }
     }
   }
 
@@ -73,7 +105,8 @@
     box.setAttribute('aria-label', 'Aviso de cookies');
     box.innerHTML =
       '<p>Usamos cookies essenciais para o site funcionar. Com a sua permissão, também usamos o ' +
-      'Microsoft Clarity para entender como as páginas são usadas (cliques e rolagem). ' +
+      'Microsoft Clarity para entender como as páginas são usadas (cliques e rolagem) e o pixel da Meta ' +
+      'para medir o resultado dos nossos anúncios no Instagram e no Facebook. ' +
       '<a href="/politica-de-privacidade#cookies">Saiba mais</a>.</p>' +
       '<div class="tp-cb-actions">' +
       '<button type="button" class="tp-cb-no">Recusar</button>' +
@@ -85,6 +118,8 @@
   }
 
   window.terapeeCookiePrefs = function () { showBanner(); };
+  // Usado por track.js antes de enviar evento à Meta ou guardar dados da campanha.
+  window.terapeeConsentGranted = function () { return read() === 'granted'; };
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('[data-cookie-prefs]');
@@ -93,7 +128,7 @@
 
   var v = read();
   if (v === 'granted') {
-    loadClarity();
+    loadOptional();
   } else if (v !== 'denied') {
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', showBanner);
